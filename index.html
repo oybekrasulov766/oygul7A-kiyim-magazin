@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Kiyim Magazin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <h1>👕 KIYIM MAGAZIN</h1>
+
+  <div class="top-bar">
+    <input type="text" id="search" placeholder="🔍 Qidirish...">
+
+    <div class="cart-box" onclick="openCart()">
+      🛒 Savat: <span id="cart">0</span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div id="container" class="container"></div>
+</main>
+
+<!-- CART MODAL -->
+<div id="cartModal" class="modal hidden">
+  <div class="modal-content">
+    <h2>🛒 Savat</h2>
+
+    <ul id="cartList"></ul>
+
+    <button onclick="closeCart()">Yopish</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
